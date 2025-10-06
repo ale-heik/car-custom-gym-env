@@ -11,5 +11,5 @@ env = gym.make('car-env-custom-v1', render_sim=False, n_steps=1000)
 # For Tensorboard logging, add a tensorboard_log argument to the PPO() method
 model = PPO("MlpPolicy", env, verbose=1)
 
-model.learn(total_timesteps=600000)
+model.learn(total_timesteps=100000)
 model.save('model_name')
